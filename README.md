@@ -6,7 +6,7 @@
 ## Projects
 ### Project 1: "Necrowmancer" - Adventure Game
 - Description
-- Links
+- [GitHub Repository}(https://github.com/br907888/necrowmancer-test)
 
 ### Project 2: "Go Fish" - Interactive Experience
 - Description
