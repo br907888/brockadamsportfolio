@@ -1,5 +1,14 @@
 
 <img src="docs/assets/headshot.png" alt="Headshot" width="200">
+<style>
+  .center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+  }
+</style>
 
 ## About Me
 I am an impassioned designer with over 4 years of experience developing web and mobile experiences for students. My work sits at the intersection of education, interactivity, and visual design. I leverage user research to build intuitive, engaging tools that make quality educational content available for everyone. I am currently a graduate student at the University of Central Florida in the Digital Media porgram. In my free time, you can find me experimenting with digital art, playing obsessive amounts of Zelda, and proclaiming that every day is the best day ever!
