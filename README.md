@@ -1,5 +1,5 @@
 
-<img src="docs/assets/headshot.png" alt="Headshot" width="200">
+<img src="docs/assets/headshot.png" alt="Headshot" width="200" class="center.img">
 <style>
   .center-img {
     display: block;
