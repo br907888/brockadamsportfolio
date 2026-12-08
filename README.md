@@ -15,6 +15,7 @@ I am an impassioned designer with over 4 years of experience developing web and 
 
 ## Projects
 ### Project 1: "Necrowmancer" - Adventure Game
+<img src="docs/assets/crowdude.png" alt="Headshot" width="400">
 - A top-down, interactive adventure game developed using p5.js. The game features dice rolling combat and hand-drawn 2D pixel art.
 - [GitHub Repository](https://github.com/br907888/necrowmancer-test)
 - [p5.js Link](https://editor.p5js.org/br907888/full/OYTy5vBRE)
