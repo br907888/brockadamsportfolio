@@ -1,3 +1,6 @@
+---
+---
+
 ![Alt text description]({{ '/assets/headshot.png' | relative_url }})
 
 
