@@ -16,7 +16,7 @@ I am an impassioned designer with over 4 years of experience developing web and 
 ## Projects
 ### Project 1: "Necrowmancer" - Adventure Game
 <img src="docs/assets/crowdude.png" alt="Necrowmancer" width="400">
-- An interactive adventure game developed using p5.js. The game is inspired by classic top-down adventure games like The Legend of Zelda, and the game features a D20 rolling combat system. All sprites were created digitally by Brock Adams
+- An interactive adventure game developed using p5.js. The game is inspired by classic top-down adventure games like The Legend of Zelda, and the game features a D20 rolling combat system. All sprites were created digitally by hand.
 - [GitHub Repository](https://github.com/br907888/necrowmancer-test)
 - [p5.js Link](https://editor.p5js.org/br907888/full/OYTy5vBRE)
 
