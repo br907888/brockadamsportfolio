@@ -1,7 +1,7 @@
 ---
 ---
 
-![Alt text description]({{ '/assets/headshot.png' | relative_url }})
+![Alt text description]({{ 'docs/assets/headshot.png' | relative_url }})
 
 
 ## About Me
