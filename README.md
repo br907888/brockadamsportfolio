@@ -1,7 +1,5 @@
 
-
-![Alt text description]({{ 'docs/assets/headshot.png' | relative_url }})
-
+<img src="docs/assets/headshot.png" alt="Headshot" width="200">
 
 ## About Me
 
