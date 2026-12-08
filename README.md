@@ -2,10 +2,11 @@
 <img src="docs/assets/headshot.png" alt="Headshot" width="200">
 
 ## About Me
+I am an impassioned designer with over 4 years of experience developing web and mobile experiences for students. My work sits at the intersection of education, interactivity, and visual design. I leverage user research to build intuitive, engaging tools that make quality educational content available for everyone. I am currently a graduate student at the University of Central Florida in the Digital Media porgram. In my free time, you can find me experimenting with digital art, playing obsessive amounts of Zelda, and proclaiming that every day is the best day ever!
 
 ## Projects
 ### Project 1: "Necrowmancer" - Adventure Game
-- An top-down, interactive adventure game developed using p5.js. The game features dice rolling combat and hand-drawn 2D pixel art.
+- A top-down, interactive adventure game developed using p5.js. The game features dice rolling combat and hand-drawn 2D pixel art.
 - [GitHub Repository](https://github.com/br907888/necrowmancer-test)
 - [p5.js Link](https://editor.p5js.org/br907888/full/OYTy5vBRE)
 
